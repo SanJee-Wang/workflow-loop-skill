@@ -1,0 +1,6 @@
+ts	phase	decision	why	evidence	result
+2026-12-02T13:59:51Z	Define	以个人设计思路 v0.3 为本地首版依据	明确目标平台与交付物	个人设计思路.md，第 4、6、12 和 19 章	采用 Codex，17 个 Playbook，19 个共享方法
+2026-12-02T13:59:51Z	Plan	只注册 engineering	用户按交付目标进入，共享方法由配方显式加载	Codex skills/list；.agents/skills/engineering	repo 范围内启用
+2026-12-02T13:59:51Z	Execute	把路由与真实文件绑定纳入结构检查	名称存在也可能引用错误文件或条件缺失	evals/check_package.py	17 份 Playbook 和 126 个步骤通过
+2026-12-02T13:59:51Z	Accept	用只读验证和局部实现分别检查真实行为	现有测试通过不能证明指定边界或新功能	record.md AC-03 和 AC-04	只读任务定位到反例；实现任务保留兼容性并通过四项测试
+2026-12-02T13:59:51Z	Accept	标识最终包文件内容	目录没有 Git 提交号	排序 skills、policies、templates 下相对文件名；逐文件拼接 UTF-8 路径、NUL、原始 SHA-256 摘要再整体 SHA-256	63 files, sha256=826e9cec832efe6eea5f6977416ea851af75194d1737be2bda0bed71eaf479f9
